@@ -1,0 +1,170 @@
+{
+  "pack": {
+    "min_format": 88,
+    "max_format": 300,
+    "description": "§c§lv2.1 §8- Dark Savanna cave\n§6By §3Rubyrak §6and §338H4CERO"
+  },
+  "catharsis:pack/v1": {
+    "id": "skyblock_dark_mode",
+    "version": "2.1",
+	"pack_required_for_config": true,
+    "dependencies": { "catharsis": ">=1.0.0-beta.21" }
+  },
+  "fabric:overlays": {
+    "entries": [
+      {
+        "directory": "the_end",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_the_end"
+        }
+      },
+      {
+        "directory": "rift",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_rift"
+        }
+      },
+      {
+        "directory": "crimson_isle",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_crimson_isle"
+        }
+      },
+      {
+        "directory": "winter_island",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_winter_island"
+        }
+      },
+      {
+        "directory": "ghosts",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_ghosts"
+        }
+      },
+      {
+        "directory": "park_wolfs",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_park_wolfs"
+        }
+      },
+      {
+        "directory": "mineshaft",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_glacite_mineshaft"
+        }
+      },
+      {
+        "directory": "dungeons",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_dungeon_instance"
+        }
+      },
+      {
+        "directory": "kuudra",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_kuudra_instance"
+        }
+      },
+      {
+        "directory": "entity_fire",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_entity_fire"
+        }
+      },
+      {
+        "directory": "fire_vanilla",
+        "condition": {
+          "condition": "fabric:and",
+          "values": [
+            {
+              "condition": "catharsis:config",
+              "pack": "skyblock_dark_mode",
+              "id": "dms_custom_fire",
+              "value": "none"
+            },
+            {
+              "condition": "catharsis:config",
+              "pack": "skyblock_dark_mode",
+              "id": "dms_entity_fire"
+            }
+          ]
+        }
+      },
+      {
+        "directory": "fire_soul",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_fire",
+          "value": "soul"
+        }
+      },
+      {
+        "directory": "fire_gray",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_fire",
+          "value": "gray"
+        }
+      },
+      {
+        "directory": "fire_desaturated",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_fire",
+          "value": "desaturated"
+        }
+      },
+      {
+        "directory": "lava_gray",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_lava",
+          "value": "gray"
+        }
+      },
+      {
+        "directory": "lava_dark",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_lava",
+          "value": "dark"
+        }
+      },
+      {
+        "directory": "lava_desaturated",
+        "condition": {
+          "condition": "catharsis:config",
+          "pack": "skyblock_dark_mode",
+          "id": "dms_custom_lava",
+          "value": "desaturated"
+        }
+      }
+    ]
+  }
+}
